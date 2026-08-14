@@ -1,20 +1,22 @@
 <div align="center">
-# 🚀 Foia Request Letter Generator
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Foia%20Request%20Letter%20Gene&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Foia Request Letter Generator Header Banner" />
 
-![Application Screenshot](./public/app-screenshot.png)
+  <h1>🚀 Foia Request Letter Generator</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/FOIA-Request-Letter-Generator"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Foia Request Letter Generator** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -27,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -34,105 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# FOIA Request Letter Generator
-
-### Empowering Transparency: Generate Formal FOIA Requests with Ease and Absolute Privacy.
-
-
----
-
-A modern, responsive, single-page web application designed to empower citizens, journalists, and researchers by simplifying the creation of formal **Freedom of Information Act (FOIA)** request letters for U.S. Federal agencies.
-
-This tool provides a clean, professional, and immersive interface that guides users through the process, generating a properly formatted letter **entirely on the client-side** to ensure absolute privacy and security.
-
-**[Note: Add a high-quality screenshot or GIF of the application here to showcase the UI.]**
-<!-- Example: ![Application Screenshot](./public/app-screenshot.png) -->
-
-## Core Principles
-
-The mission of this project is to promote government transparency and accountability. Access to information is a fundamental right in a democracy, but the process can be intimidating. This generator aims to lower that barrier, making the FOIA process accessible to everyone.
-
--   🔐 **Absolute Privacy**: No user-entered data is ever stored, monitored, or sent to a server. All generation logic happens locally in your browser. What you write is for your eyes only.
--   🌐 **Accessibility First**: A clean, responsive, and intuitive interface that works seamlessly on any device, ensuring everyone has equal access to this tool.
--    empowering **Empowerment Through Simplicity**: We transform a complex legal process into a simple, guided form, empowering people to exercise their right to know without needing legal expertise.
-
-## ✨ Key Features
-
--   **Immersive & Modern UI**: A stunning design featuring an animated nebula background and a "frosted glass" interface for a comfortable, focused, and professional user experience.
--   **Guided Form**: An intuitive, multi-step form that intelligently gathers all necessary information for a formal FOIA request, with clear labels and helpful placeholders.
--   **Client-Side Generation**: Instantly generates a complete and formally structured FOIA letter using pure JavaScript.
--   **Instant Preview & Output**: The generated letter is displayed in a clean, read-only panel for immediate review.
--   **Easy Actions**: One-click "Copy Text" functionality and a simulated "Download DOCX" button.
--   **Comprehensive SEO & Content**: Features a 3500+ word deep-dive article on the FOIA, complete with JSON-LD schema, serving as a valuable public resource.
--   **Informational Modals**: Quick access to an About page, a How-To Guide, a clear Privacy Policy, and other essential information.
--   **Fully Responsive**: Meticulously designed for a flawless experience on desktops, tablets, and mobile devices.
-
-## 🛠️ Tech Stack
-
--   **Framework**: [React](https://reactjs.org/) (v18+, Functional Components & Hooks)
--   **Language**: [TypeScript](https://www.typescriptlang.org/)
--   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
--   **Core Logic**: Pure JavaScript (Template Literals for secure, client-side text generation)
--   **Deployment**: Ready to be deployed as a static site on any modern platform (Vercel, Netlify, GitHub Pages, etc.).
-
-## 🚀 Getting Started
-
-Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
-
-### Prerequisites
-
-You will need [Node.js](https://nodejs.org/) (version 16 or later) and a package manager like `npm` or `yarn`.
-
-### Installation & Setup
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/hsinidev/foia-generator-app.git
-    cd foia-generator-app
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-    *(or `yarn install`)*
-
-3.  **Start the development server:**
-    *This project is set up as a standard static site. You can serve it with any local server. A common choice is `http-server`.*
-    ```bash
-    # If you don't have http-server, install it globally:
-    npm install -g http-server
-
-    # Run the server from the project root:
-    http-server .
-    ```
-    The application will typically be available at `http://localhost:8080`.
-
-## 🤝 Contributing
-
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have suggestions for improvements, bug fixes, or new features, please feel free to:
-
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
-
-Please ensure your code follows the existing style and that your changes are well-documented.
-
-
-
----
-
-## ⚖️ Disclaimer
-
-This tool is provided for informational purposes only and does not constitute legal advice. The generated document is a template based on common FOIA request structures. You are solely responsible for the content and accuracy of your request and for complying with all applicable federal laws and agency-specific regulations. The creators of this tool are not liable for the outcome of any FOIA request submitted using this generator. For legal matters, please consult with a qualified attorney.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
